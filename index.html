@@ -5,15 +5,17 @@
 <meta name="theme-color" content="#090a19"><meta name="description" content="打开星河，看看这棵树上为你收藏的冬日影像。">
 <link rel="icon" href="./star.svg" type="image/svg+xml">
 <title>先先子 · 圣诞快乐</title>
-  <script type="module" crossorigin src="./assets/index-_4YbmZFy.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CNDzgqj9.css">
+  <script type="module" crossorigin src="./assets/index-DwXfdWvb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BrSej0SK.css">
 </head>
 <body>
 <div id="app" data-mode="tree" data-opening>
+  <div class="landscape" aria-hidden="true"></div>
   <canvas id="night-effects" aria-hidden="true"></canvas>
   <header class="topbar">
     <a class="wordmark" href="./" aria-label="圣诞星树首页"><span data-icon="star"></span> Noël</a>
     <div class="top-actions">
+      <button class="icon-button music-button" id="music" type="button" aria-label="背景音乐" aria-pressed="false" title="播放背景音乐" data-icon="music"></button>
       <button class="icon-button" id="quality" type="button" aria-label="轻量画面" aria-pressed="false" title="轻量画面" data-icon="quality"></button>
       <button class="icon-button" id="fullscreen" type="button" aria-label="全屏观看" aria-pressed="false" title="全屏观看" data-icon="expand"></button>
     </div>
@@ -36,15 +38,17 @@
     </div>
     <p id="hint">拖动转动视角 · 点击卡片查看</p>
   </footer>
-  <aside class="opening-score" id="opening-score" aria-hidden="true">
-    <span>NOËL / 冬夜星树</span>
-    <pre id="opening-lines"></pre>
+  <aside class="opening-score" aria-hidden="true">
+    <span data-icon="star"></span><p id="opening-lines"></p>
   </aside>
   <div class="opening-title" id="opening-title" aria-hidden="true"><span>先先子</span><small>圣诞快乐</small></div>
   <button class="skip-opening" id="skip-opening" type="button" hidden>跳过开场 <span aria-hidden="true">↗</span></button>
   <dialog id="viewer" aria-labelledby="viewer-title">
     <div class="viewer-inner">
-      <div class="viewer-top"><p id="count"></p><button class="icon-button" id="close" type="button" aria-label="放回相片" title="放回相片" data-icon="close"></button></div>
+      <div class="viewer-top"><p id="count"></p>
+        <button class="icon-button music-button" id="viewer-music" type="button" aria-label="背景音乐" aria-pressed="false" title="播放背景音乐" data-icon="music"></button>
+        <button class="icon-button" id="close" type="button" aria-label="放回相片" title="放回相片" data-icon="close"></button>
+      </div>
       <div class="viewer-gallery">
         <button class="icon-button" id="previous" type="button" aria-label="上一张" data-icon="left"></button>
         <figure class="viewer-photo">
@@ -56,6 +60,6 @@
     </div>
   </dialog>
   <p id="announcer" class="visually-hidden" role="status"></p>
-</div>
+</div>
 </body>
 </html>
